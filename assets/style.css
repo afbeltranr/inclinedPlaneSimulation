@@ -1,0 +1,316 @@
+/* Custom CSS for the Inclined Plane Simulation */
+
+/* Global styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Header styles */
+h1 {
+    color: #2c3e50;
+    font-weight: 600;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+/* Card styling */
+.card {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.card-header {
+    background-color: #3498db;
+    color: white;
+    font-weight: 500;
+    border-radius: 8px 8px 0 0 !important;
+    border: none;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+/* Form controls */
+.form-label {
+    font-weight: 500;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+/* Slider customization */
+.rc-slider-track {
+    background-color: #3498db;
+}
+
+.rc-slider-handle {
+    border-color: #3498db;
+    background-color: #3498db;
+}
+
+/* Equations panel styling */
+.equations-container {
+    font-family: 'Courier New', monospace;
+    background-color: #f8f9fa;
+    padding: 1rem;
+    border-radius: 6px;
+    border: 1px solid #dee2e6;
+    max-height: 500px;
+    overflow-y: auto;
+    font-size: 0.85rem;
+}
+
+/* Compact equations panel for right sidebar */
+.equations-container-compact {
+    font-family: 'Courier New', monospace;
+    background-color: #f8f9fa;
+    padding: 0.5rem;
+    border-radius: 6px;
+    border: 1px solid #dee2e6;
+    max-height: 300px;
+    overflow-y: auto;
+    font-size: 0.75rem;
+}
+
+.equations-container h6, .equations-container-compact h6 {
+    color: #2c3e50;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 0.8rem;
+}
+
+.equations-container .text-success, .equations-container-compact .text-success {
+    color: #28a745 !important;
+    font-weight: bold;
+}
+
+.equations-container .text-danger, .equations-container-compact .text-danger {
+    color: #dc3545 !important;
+    font-weight: bold;
+}
+
+.equations-container .text-primary, .equations-container-compact .text-primary {
+    color: #007bff !important;
+}
+
+.equations-container p, .equations-container-compact p {
+    margin-bottom: 0.2rem;
+    line-height: 1.2;
+    font-size: 0.7rem;
+}
+
+.equations-container .fw-bold, .equations-container-compact .fw-bold {
+    font-weight: bold !important;
+}
+
+/* Compact card styling */
+.card-header.py-2 {
+    padding: 0.5rem 1rem !important;
+    font-size: 0.9rem;
+}
+
+.card-body.py-2 {
+    padding: 0.75rem !important;
+}
+
+/* Compact form labels */
+.form-label.small {
+    font-size: 0.8rem;
+    margin-bottom: 0.25rem;
+    font-weight: 500;
+}
+
+/* Responsive equations panel */
+@media (max-width: 1200px) {
+    .equations-container, .equations-container-compact {
+        font-size: 0.65rem;
+        padding: 0.5rem;
+    }
+    
+    .equations-container h6, .equations-container-compact h6 {
+        font-size: 0.75rem;
+    }
+    
+    .equations-container p, .equations-container-compact p {
+        font-size: 0.6rem;
+    }
+}
+
+.rc-slider-handle:hover,
+.rc-slider-handle:focus {
+    border-color: #2980b9;
+    box-shadow: 0 0 0 5px rgba(52, 152, 219, 0.2);
+}
+
+/* Input field styling */
+.form-control {
+    border-radius: 4px;
+    border: 1px solid #bdc3c7;
+    transition: border-color 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.25);
+}
+
+/* Button styling */
+.btn {
+    border-radius: 4px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Plotly graph containers */
+.js-plotly-plot {
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    background-color: white;
+    margin-bottom: 1rem;
+}
+
+/* Custom styling for checkboxes */
+.form-check-input:checked {
+    background-color: #3498db;
+    border-color: #3498db;
+}
+
+/* Small text styling */
+.text-muted.small {
+    font-size: 0.85rem;
+}
+
+/* Button group spacing */
+.btn-group .btn {
+    margin: 0 2px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container-fluid {
+        padding: 0.5rem;
+    }
+    
+    .card-body {
+        padding: 1rem;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Animation for parameter changes */
+.parameter-card {
+    transition: all 0.3s ease;
+}
+
+.parameter-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* Footer styling */
+.text-center.small {
+    color: #7f8c8d;
+    border-top: 1px solid #ecf0f1;
+    padding-top: 1rem;
+}
+
+/* Error state styling */
+.is-invalid {
+    border-color: #e74c3c;
+}
+
+.is-invalid:focus {
+    border-color: #e74c3c;
+    box-shadow: 0 0 0 0.2rem rgba(231, 76, 60, 0.25);
+}
+
+/* Success state styling */
+.is-valid {
+    border-color: #27ae60;
+}
+
+.is-valid:focus {
+    border-color: #27ae60;
+    box-shadow: 0 0 0 0.2rem rgba(39, 174, 96, 0.25);
+}
+
+/* Loading spinner */
+.loading-spinner {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255,255,255,.3);
+    border-radius: 50%;
+    border-top-color: #fff;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Tooltip styling */
+.tooltip {
+    font-size: 0.8rem;
+}
+
+/* Graph container improvements */
+.plot-container {
+    background: white;
+    border-radius: 8px;
+    padding: 0;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Force vector annotation styling */
+.js-plotly-plot .annotation {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 500 !important;
+}
+
+/* Improve force vector visibility */
+.js-plotly-plot .annotation-arrow {
+    stroke-width: 2px !important;
+}
+
+/* Custom spacing for force vectors */
+.force-vector-label {
+    background: rgba(255, 255, 255, 0.9) !important;
+    border: 1px solid rgba(0, 0, 0, 0.2) !important;
+    border-radius: 3px !important;
+    padding: 2px 4px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Slider container improvements */
+.slider-container {
+    padding: 0.5rem 0;
+    margin: 0.5rem 0;
+}
+
+/* Table styling for summary */
+.plotly table {
+    font-family: inherit;
+}
+
+/* Custom spacing */
+.mb-4 {
+    margin-bottom: 1.5rem !important;
+}
+
+.mt-4 {
+    margin-top: 1.5rem !important;
+}
